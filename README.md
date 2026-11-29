@@ -69,7 +69,7 @@ systemctl daemon-reload && systemctl enable --now disable-eee.service
 ## Current Status
 
 - **Telegram integration:** working. I can talk to R.F.X. through the bot.
-- **Proxmox API integration (read-only host and VM monitoring):** working, not yet fully validated end to end.
+- **Proxmox API integration (read-only host and VM monitoring):** working and validated end to end.
 - **Access scope:** a dedicated API token with read-only permissions. No write capability yet, deliberately.
 - **Known constraint:** the OptiPlex only has 8 GB RAM, which caps how much I can run alongside the VM.
 
@@ -82,7 +82,6 @@ systemctl daemon-reload && systemctl enable --now disable-eee.service
 
 ## What's Next
 
-- Finish validating the Proxmox monitoring workflow end to end.
 - Introduce write capabilities once read-only monitoring is solid.
 - Scale beyond the OptiPlex.
 
