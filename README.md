@@ -8,6 +8,10 @@ R.F.X. is my attempt at building a personal agentic AI assistant from scratch. I
 
 > Note: earlier drafts of this README listed Gemini as the AI layer. The running system uses Anthropic.
 
+![Proxmox VE summary for the debian-docker VM running n8n and R.F.X.](screenshots/rfx-proxmox-vm-101.png)
+
+*The Proxmox VE summary for VM 101 (debian-docker), where Docker and n8n run R.F.X.*
+
 ## Stack
 
 - **Hardware:** Dell OptiPlex 3060 Micro
@@ -90,4 +94,14 @@ systemctl daemon-reload && systemctl enable --now disable-eee.service
 - [homelab-infrastructure](https://github.com/raafae-sj/homelab-infrastructure): the hardware, networking and services behind R.F.X.
 - [proxmox-web-interface-troubleshooting](https://github.com/raafae-sj/proxmox-web-interface-troubleshooting): other real errors from this homelab, with fixes.
 
-  <img width="1919" height="960" alt="image" src="https://github.com/user-attachments/assets/99754b2d-efea-4f6f-804e-96120d0f32cd" />
+## Repository layout
+
+```
+README.md         this write-up
+screenshots/      screenshots referenced by the README
+LICENSE           MIT licence
+```
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
